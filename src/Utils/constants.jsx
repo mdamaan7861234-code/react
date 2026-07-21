@@ -1,0 +1,7 @@
+export const imgBaseURL =
+  "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/";
+export const logoURL =
+    "https://ik.imagekit.io/i08t20v8f/image.jpg_tr=f-jpg_2Ch-1024_2Cw-1024&ik-s=88c185860e019cfd43cfb676f2142863b1542158" ;
+export const swiggyURL =
+  "https://www.swiggy.com/dapi/restaurants/list/v5?lat=28.7038628&lng=77.1023104&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING";
+ export const MenuAPI = "https://www.swiggy.com/mapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=17.374638644228302&lng=78.4300148114562&restaurantId="
