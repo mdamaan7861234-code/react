@@ -1,4 +1,10 @@
 import { createContext } from "react";
 
-const HotelListContext = createContext(null)
+const HotelListContext = createContext({
+  hotelList: null,
+  setHotelList: () => {},
+  setAllItems: () => {},
+  allItems: null,
+});
+
 export default HotelListContext;

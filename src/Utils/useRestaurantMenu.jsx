@@ -1,7 +1,13 @@
 import {useEffect, useState} from "react"
 import { MenuAPI } from "./constants";
+
+
 const useRestaurantMenu = (resId) => {
     const [menu, setMenu] = useState(null);
+
+     useState(()=>{
+        getRestaurantMenu();
+    }, []);
 
 
     const getRestaurantMenu = async () => {
@@ -10,11 +16,6 @@ const useRestaurantMenu = (resId) => {
         console.log(json);
         setMenu(json);
     };
-
-    useState(()=>{
-        getRestaurantMenu();
-    }, []);
-
     
     return menu;
 };

@@ -1,19 +1,20 @@
+import { useEffect, useState } from "react";
 
-import { useEffect, useState} from "react";
+const useOnlineStatus = () => {
+  const [isOnline, setIsOnline] = useState(true);
 
-
-const useOnlineStatus = ()=>{
-    const [isOnline, setOnline] = useState(true);
-
-    useEffect(()=>{
-        window.addEventListener("offline",()=>{
-            setOnline(false);
-        });
-        window.addEventListener("online",()=>{
-            setOnline(true);
-        });
+  // check if online
+  useEffect(() => {
+    window.addEventListener("offline", () => {
+      setIsOnline(false);
     });
-    return isOnline;
+
+    window.addEventListener("online", () => {
+      setIsOnline(true);
+    });
+  });
+
+  return isOnline;
 };
 
 export default useOnlineStatus;
